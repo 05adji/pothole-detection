@@ -1,0 +1,21 @@
+# Data mentah & hasil split
+data/*
+!data/README.md
+
+# Bobot model & hasil eksperimen
+*.pt
+*.pth
+*.onnx
+runs/
+weights/
+
+# Lingkungan lokal & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Kredensial & file sistem
+.env
+.DS_Store
