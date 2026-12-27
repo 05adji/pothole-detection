@@ -1,0 +1,140 @@
+{
+  "per_country": {
+    "India": {
+      "images": 7706,
+      "images_with_pothole": 1530,
+      "boxes": 3187,
+      "small_boxes": 453
+    },
+    "Japan": {
+      "images": 10506,
+      "images_with_pothole": 1390,
+      "boxes": 2243,
+      "small_boxes": 549
+    },
+    "China_MotorBike": {
+      "images": 1977,
+      "images_with_pothole": 164,
+      "boxes": 235,
+      "small_boxes": 134
+    }
+  },
+  "exact_duplicate_groups": [],
+  "near_duplicate_groups": [
+    [
+      "India_000129.jpg",
+      "India_004540.jpg",
+      "India_007158.jpg"
+    ],
+    [
+      "India_000482.jpg",
+      "India_001739.jpg",
+      "India_008124.jpg"
+    ],
+    [
+      "India_001308.jpg",
+      "India_001964.jpg"
+    ],
+    [
+      "India_002318.jpg",
+      "India_008870.jpg"
+    ],
+    [
+      "India_002854.jpg",
+      "India_003973.jpg"
+    ],
+    [
+      "India_003234.jpg",
+      "India_004825.jpg"
+    ],
+    [
+      "India_005039.jpg",
+      "India_005687.jpg"
+    ],
+    [
+      "India_006129.jpg",
+      "India_007141.jpg"
+    ],
+    [
+      "India_009076.jpg",
+      "India_009770.jpg"
+    ],
+    [
+      "Japan_002909.jpg",
+      "Japan_008919.jpg"
+    ],
+    [
+      "Japan_003130.jpg",
+      "Japan_004433.jpg"
+    ],
+    [
+      "Japan_003492.jpg",
+      "Japan_011194.jpg"
+    ],
+    [
+      "Japan_004329.jpg",
+      "Japan_007325.jpg"
+    ],
+    [
+      "Japan_004976.jpg",
+      "Japan_009225.jpg"
+    ],
+    [
+      "Japan_005550.jpg",
+      "Japan_012402.jpg"
+    ],
+    [
+      "Japan_005919.jpg",
+      "Japan_011430.jpg"
+    ],
+    [
+      "Japan_010274.jpg",
+      "Japan_010483.jpg"
+    ],
+    [
+      "China_MotorBike_000090.jpg",
+      "China_MotorBike_000867.jpg"
+    ],
+    [
+      "China_MotorBike_000118.jpg",
+      "China_MotorBike_000292.jpg",
+      "China_MotorBike_001276.jpg",
+      "China_MotorBike_001667.jpg"
+    ],
+    [
+      "China_MotorBike_000158.jpg",
+      "China_MotorBike_001379.jpg"
+    ],
+    [
+      "China_MotorBike_000219.jpg",
+      "China_MotorBike_001883.jpg"
+    ],
+    [
+      "China_MotorBike_000222.jpg",
+      "China_MotorBike_000387.jpg"
+    ],
+    [
+      "China_MotorBike_000325.jpg",
+      "China_MotorBike_001085.jpg"
+    ],
+    [
+      "China_MotorBike_000498.jpg",
+      "China_MotorBike_001325.jpg"
+    ],
+    [
+      "China_MotorBike_000766.jpg",
+      "China_MotorBike_001717.jpg"
+    ],
+    [
+      "China_MotorBike_000772.jpg",
+      "China_MotorBike_001688.jpg"
+    ]
+  ],
+  "sample_filenames": [
+    "India_000000.jpg",
+    "India_000001.jpg",
+    "India_000002.jpg",
+    "India_000003.jpg",
+    "India_000005.jpg"
+  ]
+}
