@@ -1,0 +1,9 @@
+# Sumber data Fase 2
+rdd2022:
+  figshare_article_id: 21431547
+  countries: [India, Japan, China_MotorBike]   # India/Japan: mobil, China_MotorBike: motor
+  pothole_class: D40          # catatan: D40 juga bisa mencakup rutting/bump/separation
+paths:
+  raw: data/raw/rdd2022
+  processed: data/processed/rdd2022_pothole
+  audit: eval/audit
